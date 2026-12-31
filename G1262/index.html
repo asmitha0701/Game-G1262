@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G1262 — Galleon Bellows</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-shell">
+    <header id="hud">
+      <div class="hud-group">
+        <span class="hud-label">GALLEON BELLOWS</span>
+        <span id="status-badge" class="badge">STANDBY</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">TIME</span>
+        <span id="time-value" class="hud-value">0.0s</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">BELLOWS CYCLE</span>
+        <span id="cycle-value" class="hud-value">0 / 3</span>
+      </div>
+      <div class="hud-group">
+        <span class="hud-label">HULL INTEGRITY</span>
+        <span id="hull-value" class="hud-value">100%</span>
+      </div>
+    </header>
+
+    <main id="canvas-wrap">
+      <canvas id="game-canvas" width="960" height="540"></canvas>
+
+      <div id="start-overlay" class="overlay">
+        <div class="overlay-card">
+          <h1>GALLEON BELLOWS</h1>
+          <p class="subtitle">Sunken Deck Forge &amp; Ballast Management</p>
+          <ul class="instructions">
+            <li>Click <strong>Air Bladders</strong> to compress them and feed linked <strong>Forge Hearths</strong>.</li>
+            <li>Keep all hearths above critical temperature.</li>
+            <li><strong>Every 3rd activation</strong> reverses adjacent <strong>Conveyor</strong> directions.</li>
+            <li>Avoid <strong>Shifting Cannon Ballast</strong> rolling across the deck.</li>
+          </ul>
+          <button id="start-btn" type="button">Start</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #07131d;
+  color: #e6dfd3;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+#game-shell {
+  width: 960px;
+  max-width: 98vw;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0d2233;
+  border: 1px solid #264b66;
+  border-radius: 8px;
+  padding: 10px 16px;
+}
+
+.hud-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hud-label {
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: #8eb2cc;
+  font-weight: 600;
+}
+
+.hud-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: #f4d38c;
+  font-variant-numeric: tabular-nums;
+}
+
+.badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: #1b3b54;
+  color: #9ed4f5;
+  border: 1px solid #35678c;
+}
+
+.badge.active {
+  background: #1c4a35;
+  color: #8ff0b8;
+  border-color: #2f875c;
+}
+
+.badge.gameover {
+  background: #541d24;
+  color: #ff9ea8;
+  border-color: #963340;
+}
+
+#canvas-wrap {
+  position: relative;
+  width: 960px;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 2px solid #264b66;
+  background: #091a26;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+}
+
+#game-canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 14, 22, 0.82);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(3px);
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-card {
+  width: 460px;
+  max-width: 90%;
+  background: #0e2436;
+  border: 1px solid #38688a;
+  border-radius: 12px;
+  padding: 26px 28px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+}
+
+.overlay-card h1 {
+  font-size: 26px;
+  letter-spacing: 0.08em;
+  color: #f4d38c;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #96bad4;
+  margin-bottom: 16px;
+}
+
+.instructions {
+  text-align: left;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #d6e4ee;
+  margin-bottom: 20px;
+  padding-left: 18px;
+}
+
+.instructions li {
+  margin-bottom: 6px;
+}
+
+#start-btn {
+  background: linear-gradient(180deg, #e5a94c, #c47d24);
+  color: #161008;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 30px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+#start-btn:hover {
+  filter: brightness(1.08);
+}
+
+#start-btn:active {
+  transform: scale(0.97);
+}
